@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Window theme applied before Compose draws (splash background, status bar).
+      Dark-only, red/black identity. Uses a framework parent to avoid pulling in
+      the Material Components view library — the UI itself is 100% Compose.
+    -->
+    <style name="Theme.LocalCallBlocker" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorAccent">@color/primary</item>
+    </style>
+</resources>

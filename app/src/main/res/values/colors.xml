@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors the Compose palette in ui/theme/Color.kt for the window theme. -->
+    <color name="background">#FF0A0A0B</color>
+    <color name="primary">#FFE01B24</color>
+</resources>

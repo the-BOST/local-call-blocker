@@ -1,0 +1,316 @@
+{
+  "_comment": "Plages ARCEP réservées au démarchage téléphonique en France. Susceptibles d'évoluer : vérifiez la liste officielle sur arcep.fr et rechargez ce fichier via Réglages > Recharger les règles ARCEP.",
+  "seedVersion": 1,
+  "rules": [
+    {
+      "label": "Répertoire (liste blanche)",
+      "matchType": "CONTACT",
+      "pattern": "",
+      "action": "ALLOW",
+      "channel": "BOTH",
+      "priority": 0,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "Numéro masqué",
+      "matchType": "ANONYMOUS",
+      "pattern": "",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 10,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33162",
+      "matchType": "PREFIX",
+      "pattern": "+33162",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 100,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33163",
+      "matchType": "PREFIX",
+      "pattern": "+33163",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 101,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33164",
+      "matchType": "PREFIX",
+      "pattern": "+33164",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 102,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33165",
+      "matchType": "PREFIX",
+      "pattern": "+33165",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 103,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33166",
+      "matchType": "PREFIX",
+      "pattern": "+33166",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 104,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33167",
+      "matchType": "PREFIX",
+      "pattern": "+33167",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 105,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33168",
+      "matchType": "PREFIX",
+      "pattern": "+33168",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 106,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33169",
+      "matchType": "PREFIX",
+      "pattern": "+33169",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 107,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33270",
+      "matchType": "PREFIX",
+      "pattern": "+33270",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 108,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33271",
+      "matchType": "PREFIX",
+      "pattern": "+33271",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 109,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33272",
+      "matchType": "PREFIX",
+      "pattern": "+33272",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 110,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33273",
+      "matchType": "PREFIX",
+      "pattern": "+33273",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 111,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33274",
+      "matchType": "PREFIX",
+      "pattern": "+33274",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 112,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33275",
+      "matchType": "PREFIX",
+      "pattern": "+33275",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 113,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33276",
+      "matchType": "PREFIX",
+      "pattern": "+33276",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 114,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33277",
+      "matchType": "PREFIX",
+      "pattern": "+33277",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 115,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33278",
+      "matchType": "PREFIX",
+      "pattern": "+33278",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 116,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33377",
+      "matchType": "PREFIX",
+      "pattern": "+33377",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 117,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33378",
+      "matchType": "PREFIX",
+      "pattern": "+33378",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 118,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33379",
+      "matchType": "PREFIX",
+      "pattern": "+33379",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 119,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33424",
+      "matchType": "PREFIX",
+      "pattern": "+33424",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 120,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33425",
+      "matchType": "PREFIX",
+      "pattern": "+33425",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 121,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33426",
+      "matchType": "PREFIX",
+      "pattern": "+33426",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 122,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33427",
+      "matchType": "PREFIX",
+      "pattern": "+33427",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 123,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33428",
+      "matchType": "PREFIX",
+      "pattern": "+33428",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 124,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33568",
+      "matchType": "PREFIX",
+      "pattern": "+33568",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 125,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33569",
+      "matchType": "PREFIX",
+      "pattern": "+33569",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 126,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33948",
+      "matchType": "PREFIX",
+      "pattern": "+33948",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 127,
+      "enabled": true,
+      "matchBody": false
+    },
+    {
+      "label": "ARCEP démarchage +33949",
+      "matchType": "PREFIX",
+      "pattern": "+33949",
+      "action": "REJECT",
+      "channel": "CALL",
+      "priority": 128,
+      "enabled": true,
+      "matchBody": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android / IDE
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# OS
+.DS_Store
+
+# Keystore (never commit signing material)
+*.jks
+*.keystore
+!debug.keystore
+
+# Build outputs / logs
+*.apk
+*.aab
+*.log
+.env
+.claude/

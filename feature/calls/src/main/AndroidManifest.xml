@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Needed for the CONTACT whitelist (address-book matching). -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <!-- Role-loss and watchdog notifications (API 33+). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Optional exclusion from battery optimization (sideload/F-Droid). -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application>
+        <!--
+          CallScreeningService: the system binds this to screen incoming calls
+          before they reach the InCallService (before any audio focus). The
+          BIND_SCREENING_SERVICE permission ensures only the system can bind it.
+        -->
+        <service
+            android:name=".service.CallScreeningServiceImpl"
+            android:permission="android.permission.BIND_SCREENING_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>
