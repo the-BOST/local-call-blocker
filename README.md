@@ -4,6 +4,14 @@ Offline call and SMS blocker for Android. Unwanted calls are rejected through th
 `CallScreeningService` API before they reach the dialer, so a blocked call never rings,
 vibrates or plays through a Bluetooth headset. No `INTERNET` permission: nothing leaves the phone.
 
+| Dashboard | Journal | Rules |
+|---|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Journal](docs/screenshots/journal.png) | ![Rules](docs/screenshots/rules.png) |
+| **Rule sandbox** | **Profiles** | **Settings** |
+| ![Rule sandbox](docs/screenshots/rule-sandbox.png) | ![Profiles](docs/screenshots/profiles.png) | ![Settings](docs/screenshots/settings.png) |
+
+The UI is in French. Screenshots show sample data (fictitious numbers).
+
 ## Installation
 
 Requirements: JDK 17+, Android SDK with platform 35 and build-tools 35.0.0, an Android 10+ device.
